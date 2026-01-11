@@ -1,0 +1,3422 @@
+{
+    "folders": [
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-13",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-15",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-19",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-24",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-27",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-29",
+        "D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025",
+        "D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\P\u0131nar_Kido_Kakaolu_S\u00fct_180_ml",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u0130\u00e7im_Rahat_Yar\u0131m_Ya\u011fl\u0131_Laktozsuz_S\u00fct_1_L",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Nuh_un_Ankara_Yass\u0131_Spagetti_Makarna_500_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Gong_Peynir_ve_Ac\u0131_\u00c7e\u015fnili_Pirin\u00e7_Patla\u011f\u0131_68_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Crax_Baharatl\u0131_\u00c7ubuk_Kraker_45_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Alt\u0131nba\u015fak_\u00c7\u00f6rek_Otlu_Kinoal\u0131_Light_Bisk\u00fcvi_5_x_40_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Han\u0131meller_Damla_\u00c7ikolata_82_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Probis_At\u0131\u015ft\u0131rmal\u0131k_75_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Cin_Bisk\u00fcvi_Portakall\u0131_Tek_Lokmal\u0131k_114_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Tartini_Frambuazl\u0131_Turta_Kek_114_g",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\S\u0131rma_Ay\u00e7i\u00e7ek_Ya\u011f\u0131_5_L",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Komili_Ay\u00e7i\u00e7ek_Ya\u011f\u0131_2_L",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00c7aml\u0131ca_Frambuaz_Aromal\u0131_Cam_\u015ei\u015fe_Gazoz_6_x_200_ml",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Damla_Minera_Limon_Aromal\u0131_Maden_Suyu_6_x_200_ml",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Tamek_\u015eeftali_Nektar\u0131_1_L",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Cappy_Pulpy_Portakal_330_ml",
+        "D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Fuse_Tea_Egzotik_Ejder___\u00c7ark\u0131felek_Aromal\u0131_So\u011fuk_\u00c7ay_1_L"
+    ],
+    "settings_store": {
+        "\u00dclker \u00c7ikolatal\u0131 Gofret 36 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7ikolatal\u0131 Gofret 36 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fora Sade Siyah Zeytin Ezmesi 340 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fora Sade Siyah Zeytin Ezmesi 340 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-24": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek \u00c7ikolatal\u0131 Kek 60 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek \u00c7ikolatal\u0131 Kek 60 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7izi Crackers 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7izi Crackers 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Pizza Kraker 76 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Pizza Kraker 76 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin \u00c7ilek Soslu Bisk\u00fcvi 114 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kekstra \u00c7ilek 35 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kekstra \u00c7ilek 35 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido S\u00fctl\u00fc \u00c7ikolatal\u0131 Gofret 35 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-19": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido S\u00fctl\u00fc \u00c7ikolatal\u0131 Gofret 35 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Casey Kakaolu Kek 220 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-27": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Baharatl\u0131 \u00c7ubuk Kraker 80 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-11-23": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ancora %100 Nar Suyu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tube Hot & Spicy 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tube Hot & Spicy 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Kelebek Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Kelebek Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vivident Cube Mega Nane Aromal\u0131 Sak\u0131z 86 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bili Bili Yumurta 15 Adet 63-72 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Ac\u0131l\u0131 M\u0131s\u0131r Cips 130 G::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-13": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba T\u0131rt\u0131kl\u0131 Patates Cips 150 G::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-15": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Migros Ton Bal\u0131\u011f\u0131 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Migros Ton Bal\u0131\u011f\u0131 2 x 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tube Original Patates \u00c7erezi 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tube Original Patates \u00c7erezi 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Migros Biber Dolgulu Ye\u015fil Zeytin 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-24": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Earl Grey Demlik Po\u015fet \u00c7ay\u0131 100'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Migros Yar\u0131m Ya\u011fl\u0131 Uht Laktozsuz S\u00fct 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-29": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Migros Kakaolu Puding 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-29": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Jumbo Paket Tavuk Aromal\u0131 Noodle 120 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Jumbo Paket Tavuk Aromal\u0131 Noodle 120 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7aykur Tiryaki 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Familia Pe\u00e7ete 200'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Salatal\u0131k Tur\u015fusu 680 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Jacobs Selection Filtre Kahve 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Yass\u0131 Spagetti Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bah\u00e7\u0131van Laktozsuz S\u00fczme Peynir 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bah\u00e7\u0131van Laktozsuz Labne Peynir 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bah\u00e7\u0131van Yar\u0131m Ya\u011fl\u0131 Tost Peyniri Laktozsuz Dilimli 225 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Polonez Dana Kasap Sucuk 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Karadeniz Bardak Po\u015fet \u00c7ay\u0131 25'li::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kurukahveci Mehmet Efendi T\u00fcrk Kahvesi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Marmarabirlik Do\u011fal Salamura Siyah Zeytin XL Boy 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131n\u0131k Sade Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Buono B\u00fct\u00fcn Bademli S\u00fctl\u00fc \u00c7ikolata 80 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Luppo Kakaolu Sandvi\u00e7 Kek 184 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Luppo Kakaolu Sandvi\u00e7 Kek 184 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nut Master Nutbari Kakaolu F\u0131nd\u0131k Kremas\u0131 & Grissini 52 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Koroplast F\u0131r\u0131n Torbas\u0131 8 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Koroplast Pi\u015firme Ka\u011f\u0131d\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Jalapone Tur\u015fu 330 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "SuperFresh 3x200 gr S\u00fct M\u0131s\u0131r::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr Et Suyuna Asma Yaprakl\u0131 \u00c7orba 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Do\u011fu Karadeniz Bardak Po\u015fet \u00c7ay 100'l\u00fc 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Abdullah Efendi T\u00fcrk Kahvesi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Balparmak Yayla ve Ova \u00c7i\u00e7ek Bal\u0131 850 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-07": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti \u0130\u00e7ibol Antep F\u0131st\u0131kl\u0131 \u00c7ikolata 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestle Damak Antep F\u0131st\u0131kl\u0131 Kare Tablet \u00c7ikolata 60 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Burgu Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sayley Kakaolu F\u0131nd\u0131k Kremas\u0131 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Osmano\u011flu Taste Flavored Bird Delight 180 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido Trio Beyaz S\u00fctl\u00fc Bitter \u00c7ikolatal\u0131 Gofret 36.5 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00d6zkaynak Sade Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Uluda\u011f Limonata 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okonat 33 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cheetos Mini Shots S\u00fct M\u0131s\u0131r 3 x 14 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum Domates Sal\u00e7as\u0131 830 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Ho\u015fbe\u015f F\u0131nd\u0131k Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum Garnit\u00fcr 560 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Kar\u0131\u015f\u0131k Tur\u015fu 680 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Ice Tea Ahududu Aromal\u0131 So\u011fuk \u00c7ay 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Karam Gurme 3x50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nuh'un Ankara Dirsek Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Antebella %30 Antep F\u0131st\u0131k Kremas\u0131 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Gong M\u0131s\u0131r ve Pirin\u00e7 Patla\u011f\u0131 64 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7izi Peynir & So\u011fan \u00c7\u0131t\u0131r At\u0131\u015ft\u0131rmal\u0131k 80 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Startop \u00c7ikolatal\u0131 Draje 81 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nutymax Antep F\u0131st\u0131kl\u0131 Gofret 44 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Karam Gurme Bitter \u00c7ikolatal\u0131 Gofret 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Tuzlu Kavrulmu\u015f \u0130thal Dakota Ay \u00c7ekirde\u011fi 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Ac\u0131 Biberiye Tur\u015fusu 335 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum Tatl\u0131 Biber Sal\u00e7as\u0131 650 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Derya Ton Bal\u0131k 2 x 260 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Av\u015far Karadut & Frenk \u00dcz\u00fcm\u00fc Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u0131rma C Vitaminli Limon Aromal\u0131 Do\u011fal Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Koroplast Buzdolabi Poseti Orta Boy 38 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Karadeniz Siyah \u00c7ay 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nutella 630 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sayley Dup S\u00fctl\u00fc ve Kakaolu F\u0131nd\u0131k Kremas\u0131 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Ho\u015fbe\u015f \u00c7ilek Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cicibebe Bisk\u00fcvi 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Centro Muz Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Mant\u0131 Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sole Ay\u00e7i\u00e7ek Ya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum K\u00f6zlenmi\u015f Biber 680 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Av\u015far Mango & Ananas Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Mini Hindistan Cevizli 10'lu 180 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Siveno Do\u011fal Roll-On Kad\u0131nlar \u0130\u00e7in 50 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mutlu Midye Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Demlik Po\u015fet Siyah \u00c7ay 48'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Mood 110 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bifa Keks Hindistan Cevizli Marshmallow Kare Kek 175 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Puf Kakaolu Bisk\u00fcvi 18 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Tavuk Aromal\u0131 Haz\u0131r Noodle 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Hero Baby Kar\u0131\u015f\u0131k Meyveli Kavanoz Mama 5+ Ay 125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Le'Cola Gazl\u0131 \u0130\u00e7ecek 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Le'Cola \u015eekersiz Gazl\u0131 \u0130\u00e7ecek 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip Latte So\u011fuk Kahve 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Red Bull Enerji \u0130\u00e7ece\u011fi 355 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Av\u015far C Plus Ye\u015fil Elma Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okoprens Bisk\u00fcvi 480 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Bur\u00e7ak Sultani \u00dcz\u00fcml\u00fc Kepekli Bisk\u00fcvi 369 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Milka Bonibon Draje 3 x 24.3 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr.Bee Lavabo A\u00e7 3 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Asperox Mavi G\u00fc\u00e7 Kire\u00e7 \u00c7\u00f6z\u00fcc\u00fc Sprey 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "G\u00fcldal Kire\u00e7 \u00c7\u00f6z\u00fcc\u00fc 1l::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Powerdent 3D Beyazl\u0131k Etkili Di\u015f Macunu 75 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Carrefour K\u0131rm\u0131z\u0131 Yerli Mercimek 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Rolls Ac\u0131 109 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cook Buzdolab\u0131 Po\u015feti K\u00fc\u00e7\u00fck Boy 30 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130lkg\u00fcn Vi\u015fne Re\u00e7eli 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Black Label Demlik Po\u015fet \u00c7ay 100'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Serel Kakaolu Helva 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Serel Cevizli Helva 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Serel Sade Helva 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Casey Meyveli Kek 220 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebeto Happy Laces Mandarin & Raspberry Candy 75g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Centro S\u00fctl\u00fc F\u0131nd\u0131k Kremal\u0131 Gofret 3 x 20 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse Portakal J\u00f6leli Bisk\u00fcvi 114 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse P\u00f6tib\u00f6r Bisk\u00fcvi Kakaolu 175 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestl\u00e9 Nesquik Gofret 26.7 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Medjoul Hurma 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Bol Tuzlu Kavrulmu\u015f Yerli Dakota \u00c7ekirde\u011fi 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cheetos F\u0131r\u0131ndan F\u0131st\u0131k Aromal\u0131 M\u0131s\u0131r \u00c7erezi 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Dev Baharatl\u0131 Domates Sosu M\u0131s\u0131r \u00c7erezi Parti Boy 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Rolls Ac\u0131 125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Beyaz Leblebi 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Efsane Yerli Pilavl\u0131k Pirin\u00e7 2.5 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Efsane Ekonomik Pilavl\u0131k Pirin\u00e7 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci K\u0131rm\u0131z\u0131 Biber Dolgulu Ye\u015fil Zeytin 161-180 Boy 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Salata Sosu 350 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum Bezelye Konserve 830 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie 5'li Tavuk Aromal\u0131 Haz\u0131r Noodle 5 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum M\u0131s\u0131r Konservesi 340 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sofra Rafine Sofra Tuzu 750 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Ice Tea Mango 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Uluda\u011f Limonata \u015eekersiz 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u015e\u00f6len Papita Brownie Vi\u015fneli 40 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dardanel Ton Bal\u0131\u011f\u0131 2x170 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip 3'\u00fc 1 Arada Klasik Kahve 18 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Powerdent Aile Di\u015f Macunu 125 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex Stre\u00e7 Film 50 m::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Balparmak Balkovan S\u00fczme \u00c7i\u00e7ek Bal\u0131 650 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Binbo\u011fa Kooperatif Bal\u0131 S\u00fczme \u00c7i\u00e7ek Bal\u0131 650 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Serel \u00c7ifte Kavrulmu\u015f Tahin 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Tutku Po\u015fet 210 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebeto Cool Beans Berry Fliptop 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Bur\u00e7ak Yulafl\u0131 Bisk\u00fcvi 3x125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Bur\u00e7ak S\u00fctl\u00fc \u00c7ikolatal\u0131 Bisk\u00fcvi 114 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Patlayan Lezzet Ac\u0131 Baharatl\u0131 \u00c7ubuk Kraker 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Mini M\u0131s\u0131rl\u0131 Bal\u0131k Kraker 70 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kekstra J\u00f6lebol \u00c7ilekli Mini Kek 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin Portakall\u0131 J\u00f6leli Bisk\u00fcvi 25 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Benim'O Chocolate Biscuit 77 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Halley 3 x 66 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku Miniki Nuga 16'l\u0131 240 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lezzethane Bademli Kavala Kurabiyesi 290 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Centro \u00c7ilek Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patito Yo\u011furt ve Mevsim Ye\u015fillikli Patates Ka\u015f\u0131k Cips 90 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cardella Spagetti Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Spagetti Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Kuru Fasulye 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ekmecik Yumurtal\u0131 Tereya\u011fl\u0131 Eri\u015fte 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cardella Burgu Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Fiyonk Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Filiz Arpa \u015eehriye 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bol Bol Hamburger Sos 330 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bol Bol Ket\u00e7ap 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bol Bol Ac\u0131l\u0131 Ket\u00e7ap 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "H\u00fcrrem Et Bulyon 8 x 10 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "H\u00fcrrem Tavuk Bulyon 8 x 10 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Pul Biber 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pepsi Cola 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Karl\u0131tepe Limon Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Assu Pet \u015ei\u015fe Su 12 x 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Black Bruin Kutu Enerji\u0307 \u0130\u00e7ece\u011fi 500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Ihlamur 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Duru Pratik Barbunya Pilaki 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Probis Sandvi\u00e7 Bisk\u00fcvi 448 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ay-Pop Patlam\u0131\u015f M\u0131s\u0131r 65 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pepsi Zero Sugar Kola Pet 4 x 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u00fchne Barbek\u00fc Sos 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestl\u00e9 Coffee Mate 625 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestl\u00e9 1927 F\u0131nd\u0131k Kremal\u0131 S\u00fctl\u00fc \u00c7ikolata Kapl\u0131 Gofret 28 gr 12'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Detan S\u00fcper Elektrolikit Yede\u011fi 60 Gece::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doa Arap Sabunu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Powerkey Led Ampul 9W::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Gillette Permatik Kullan At T\u0131ra\u015f B\u0131\u00e7a\u011f\u0131 5 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Karayel Limon Kolonyas\u0131 400 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nivea Fresh Active Erkek Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Powerdent Shine \u00c7ocuk Di\u015f F\u0131r\u00e7as\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Glint \u00c7ok Ama\u00e7l\u0131 Bitkisel Temizleyici 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Colgate Kal\u0131c\u0131 Beyazl\u0131k 75 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex Buzdolab\u0131 Po\u015feti 24 x 38 cm 100'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex \u00c7\u00f6p Torbas\u0131 K\u00fc\u00e7\u00fck Boy 40'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr. Green Oluklu Bula\u015f\u0131k S\u00fcngeri 5'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Colgate Max White Beyaz Kristaller Nane Ferahl\u0131\u011f\u0131 Di\u015f Macunu 50 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sensodyne Cool Mint Di\u015f Macunu 110 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ekmecik B\u00fcy\u00fck Tost Ekme\u011fi 670 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Bardak Po\u015fet Siyah \u00c7ay 25'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130lkg\u00fcn \u00c7ilek Re\u00e7eli 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Of\u00e7ay Hazine Demlik \u00c7ay 30'lu 450 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Balparmak Yayla & Ova Bal\u0131 460 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Jacobs Cronat Gold Kahve 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe 3'\u00fc 1 Arada Original \u00c7\u00f6z\u00fcnebilir Kahve 10 x 17.5 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip 3'\u00fc 1 Arada F\u0131nd\u0131k Aromal\u0131 Kahve 18 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Ceylon Siyah \u00c7ay 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip 3'\u00fc 1 Arada Latte 18 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Topkek F\u0131nd\u0131kl\u0131 Kakaolu Kek 35 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Rondo \u00c7ilek Kremal\u0131 Bisk\u00fcvi 4'l\u00fc 244 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Rondo Muzlu Kremal\u0131 Bisk\u00fcvi 4 x 61 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Nero 3 x 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Gong Ball\u0131 Hardall\u0131 M\u0131s\u0131r ve Pirin\u00e7 Patla\u011f\u0131 34 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Susaml\u0131 \u00c7ubuk Kraker 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Alt\u0131nba\u015fak Tah\u0131l Cipsi 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Burcak Biskuvi 3'lu 393 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Bitter \u00c7ikolatal\u0131 Kek 55 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Patlayan Lezzet Chili Lime \u00c7ubuk Kraker 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse P\u00f6tib\u00f6r Bisk\u00fcvi 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Probis Sandvi\u00e7 Bisk\u00fcvi 10 x 28 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Casey \u00c7ikolata Sos Kaplamal\u0131 Kek 180 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido Karamelli Gofret 37 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker P\u00f6tib\u00f6r Bisk\u00fcvi 450 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse P\u00f6tib\u00f6r Bisk\u00fcvi 175 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Piko Portakall\u0131 & Pirin\u00e7 Patlakl\u0131 \u00c7ikolata 18 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's Baharat \u00c7e\u015fnili S\u00fcper Boy 107 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's S\u00fczme Peynir ve Taze So\u011fan Tad\u0131nda Cips 125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's Yo\u011furt Mevsim Ye\u015fillikli Patates Cipsi S\u00fcper Boy 125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Taco Spicy Corn Chips Me ga Size 218 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Nohut 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Beyaz Nohut 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban K\u00f6ftelik Bulgur 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Pilavl\u0131k Bulgur 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cardella Arpa \u015eehriye 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u0131r\u0131m S\u0131zma Zeytinya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Efor Beyaz Sirke 2 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie K\u00f6rili Haz\u0131r Noodle 5x75 gr::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Hero Baby S\u00fctl\u00fc 8 Tah\u0131ll\u0131 Meyveli P\u00fcre 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr \u00c7abuk \u00c7orba Mercimek 22 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Cheddar Sos 240 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "SuperFresh SuperTon Ton Bal\u0131\u011f\u0131 2 x 135 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Teatone \u015eeftali Aromal\u0131 Buzlu \u00c7ay 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Le'Porta Portakal Aromal\u0131 Gazl\u0131 \u0130\u00e7ecek 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Ice Tea \u015eeftali 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ozmo Hoppo \u00c7ilek Krema Dolgulu Bisk\u00fcvi 40 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Pia Red Velvet 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yurdum K\u00f6zlenmi\u015f Patl\u0131can 510 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kelly's Corn Flakes 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yedig\u00fcn Portakal Meyveli Gazoz Pet 2.5 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tadelle Maxinut F\u0131nd\u0131kl\u0131 Gofret 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Yupo \u00c7okojelo B\u00f6\u011f\u00fcrtlen Aromal\u0131 20 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Duru Natural Olive Zeytinya\u011f\u0131 \u00d6zl\u00fc Du\u015f Sabunu 4 x 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vernel G\u00fcl\u00fcn B\u00fcy\u00fcs\u00fc 30 Y\u0131kama \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131 3 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ey\u00fcp Sabri Tuncer Do\u011fal Zeytinya\u011fl\u0131 S\u0131v\u0131 Sabun 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Domestos Yo\u011fun K\u0131vaml\u0131 \u00c7ama\u015f\u0131r Suyu Kar Beyaz 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "G\u00fcldal \u00c7am Kokulu Ultra \u00c7ama\u015f\u0131r Suyu 2.78 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Active Fresh Beyazlar \u0130\u00e7in Toz \u00c7ama\u015f\u0131r Deterjan\u0131 5 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Agu Baby Bebek Islak Havlusu 56'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pofu Islak Havlu 50'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Detan 60 Gece Elektrolikit Cihaz + Yedek::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Detan S\u00fcper Mat Cihaz + Tablet 10'lu::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Man's Tek B\u0131\u00e7akl\u0131 T\u0131ra\u015f B\u0131\u00e7a\u011f\u0131 6 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mercy Rebul Black Edp Erkek Parf\u00fcm\u00fc 50 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex \u00c7\u00f6p Torbas\u0131 B\u00fcy\u00fck Boy 20'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex \u00c7\u00f6p Torbas\u0131 Orta Boy 30'lu::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Wellnax Dolap \u00c7ekmece Kokusu 21 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Asperox Sar\u0131 G\u00fc\u00e7 Ultra Ya\u011f \u00c7\u00f6z\u00fcc\u00fc Sprey 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "NIVEA Kad\u0131n Fresh Natural Roll-on Deodorant 25 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Krem Amonyakl\u0131 500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr.Bee Krem Amonyakl\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr.Green \u00c7elik Ovma Teli 4'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pantene Kepe\u011fe Kar\u015f\u0131 Etkili 3'\u00fc 1 Arada \u015eampuan 400 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Colgate Max White Kalici Beyazlik Dis Macunu 125 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex Pi\u015firme Ka\u011f\u0131d\u0131 16'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fairy Limon S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "A Plus Besleyici Ya\u011f Terapisi Hindistan Cevizi & Argan Y\u0131pranm\u0131\u015f Sa\u00e7lar \u0130\u00e7in Sa\u00e7 Kremi 600 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Capitol Y\u0131pranm\u0131\u015f Sa\u00e7lar \u0130\u00e7in \u015eampuan 700 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bind Activit Bula\u015f\u0131k Makinesi Parlat\u0131c\u0131 450 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Peros Do\u011fal Ferahl\u0131k Ultra \u00c7ama\u015f\u0131r Suyu 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Koroplast Buzdolab\u0131 Po\u015feti Orta Boy 30'lu::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ekmecik Tam Bu\u011fday Tost Ekme\u011fi 350 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ekmecik Kepekli Ekmek 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-09": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kurukahveci Mehmet Efendi Turkish Coffee 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Atat\u00fcrk Orman \u00c7iftli\u011fi T\u00fcrk Kahvesi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Rize Siyah \u00c7ay 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7aykur Rize Turist \u00c7ay\u0131 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Slim Plus Kay\u0131s\u0131l\u0131 Form \u00c7ay 20'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Binbo\u011fa Kooperatif Bal\u0131 \u00c7i\u00e7ek Bal\u0131 325 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nazo Portakal Aromal\u0131 Toz \u0130\u00e7ecek 9 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Serel Harnup Pekmezi 800 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Filiz Siyah \u00c7ay 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Bergamot Aromal\u0131 Siyah \u00c7ay 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cafe Crown Choco Vitamin ve Mineralli \u0130\u00e7ecek 14,5g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Casey Kakaolu F\u0131nd\u0131kl\u0131 Kek 45 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bruno Kremal\u0131 Bisk\u00fcvi 300 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bruno Muzlu Kremal\u0131 Bisk\u00fcvi 300 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okokrem 950 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Biskrem 150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Haribo Chamallows Pembe & Beyaz 130 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebeto Cool Beans Tropic Mix Soft Candy 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ya\u015fam Tam Bu\u011fday Unlu Bisk\u00fcvi 3 x 131 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse F\u0131nd\u0131kl\u0131 Bisk\u00fcvi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Baharatli Cubuk Kraker 45 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dankek Tart Kek \u00c7ilekli 180 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okoprens 10'lu 300 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sn\u0131t\u0131 Kakao Kremal\u0131 Sandivi\u00e7 Bisk\u00fcvi 300 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Haylayf Bisk\u00fcvi 256 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Mini Muzlu Kek 180 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Browni Intense Mini \u00c7ikolatal\u0131 Kek 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Time Wafer Master F\u0131nd\u0131kl\u0131 Gofret 65 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker P\u00f6tib\u00f6r Kakaolu Bisk\u00fcvi 450 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7okkolata Mini \u00c7ikolatal\u0131 Bar 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Kavrulmu\u015f Kabak \u00c7ekirde\u011fi 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Tuzsuz Kavrulmu\u015f \u0130thal Dakota Ay \u00c7ekirde\u011fi 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's Classic 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patito 150 gr Sade::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban \u0130ri Kuru Fasulye 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cardella Fiyonk Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cardella \u0130nce Uzun Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lezzet-i Efsane Basmati Pirin\u00e7 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Komili Riviera Zeytinya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Komili Nat\u00fcrel S\u0131zma Zeytinya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dr. Oetker Chocolate Pudding 147 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Az Tuzlu Siyah Zeytin 261-320 Boy 800 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 \u00dcz\u00fcm Sirkesi 750 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Daphne Vanilinli Pasta Kremas\u0131 140 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Daphne Kakaolu Pasta Kremas\u0131 160 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dr. Oetker Krem \u015eanti 144 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Siyah Zeytin Vakum 351-380 2XS Boy 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Siyah Zeytin 231-290 Boy 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Baharatl\u0131 \u00c7ekirdeksiz Ye\u015fil Zeytin 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Do\u011fal Salamura Ya\u011fl\u0131 Siyah Zeytin 321-380 Boy 250 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bol Bol Chipotle Sos 315 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Heinz Ket\u00e7ap 460 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Heinz Mayonez 400 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr Et Suyu Tablet Bulyon 12 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr Tavuk Suyu Tablet Bulyon 12 adet::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Kimyon 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Kekik 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Nane 30 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Karabiber 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Le'monatta Limonata 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "OBSESSO Iced Coffee Mocha 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe Xpress Original So\u011fuk Kahve 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u00fchne Hardal 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Benimo Bitter \u00c7ikolatal\u0131 Bisk\u00fcvi 80 g x 3::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nutymax Hazelnut Cream Wafer 44 g x 3::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Ice Tea \u015eeftali Pet 4 x 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Yellow Label Demlik Po\u015fet \u00c7ay 100 x 3.2 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Coco Star Sandvi\u00e7 Bisk\u00fcvi 22 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Milka \u00c7ilekli \u00c7ikolata 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Duru Ya\u011fmur Orman\u0131 Du\u015f Sabunu 4x150 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bulut Parf\u00fcm Serisi Konsantre \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 1500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Domestos \u00c7ama\u015f\u0131r Suyu Da\u011f Esintisi 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "I\u015f\u0131l Okyanus Mineralleri Kokulu S\u0131v\u0131 Sabun 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "G\u00fcldal \u00c7ama\u015f\u0131r Suyu 2500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Domestos \u00c7am Ferahl\u0131\u011f\u0131 3.24 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Krem Sprey Limon 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Krem Sprey Amonyak 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "G\u00fcldal Ya\u011f \u00c7\u00f6z\u00fcc\u00fc 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Epi Sir A\u011fda Band\u0131 41'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Gillette Simply Venus 2 B\u0131\u00e7akl\u0131 T\u0131ra\u015f B\u0131\u00e7a\u011f\u0131 4'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Gillette Blue 3 Comfort Slalom T\u0131ra\u015f B\u0131\u00e7a\u011f\u0131 3'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Man's \u00c7ift B\u0131\u00e7akl\u0131 T\u0131ra\u015f B\u0131\u00e7a\u011f\u0131::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Aks Bril Banyo Temizleyici 1000 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Ultra An\u0131nda Etki Kir & Ya\u011f S\u00f6k\u00fcc\u00fc 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Roomstar Bahar Tazeli\u011fi Oda Spreyi Yedek 300 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Man's Pro T\u0131ra\u015f K\u00f6p\u00fc\u011f\u00fc Power 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Man's Pro T\u0131ra\u015f K\u00f6p\u00fc\u011f\u00fc Marine 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Aks Lavanta Kokulu Y\u00fczey Temizleyici 1500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Desto Elma Kokulu S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nivea Fresh Active Erkek Stick Deodorant 40 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dalin Bebek \u015eampuan\u0131 E\u011flen-\u00d6\u011fren Serisi Civciv \u015ei\u015fe 500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Agu Baby Bebek \u015eampuan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Aks Cam Temizleyici Mavi 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Desto Sar\u0131 Limon Kokulu S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Senfoni S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 4 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Clear Men Cool Sport Menthol Kepek \u015eampuan\u0131 600 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Head & Shoulders Klasik Bak\u0131m \u015eampuan 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Capitol Besleyici Bak\u0131m Kremi 700 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bind Activit Bula\u015f\u0131k Makinesi Temizleyici 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bind Activit Bula\u015f\u0131k Makinesi Tuzu 1.5 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fairy Platinum Bula\u015f\u0131k Makinesi Deterjan\u0131 Kaps\u00fcl\u00fc Limon Kokulu 43 Adet::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Turco Do\u011fadan Ye\u015fil Sabun & Ye\u015fil \u00c7am Y\u00fczey Temizlik Havlusu 100'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vivident 45 Dakika Nane Aromal\u0131 Sak\u0131z 26 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vivident 45 Dakika Nane Aromal\u0131 Kutu Sak\u0131z 33 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sarelle Kakaolu F\u0131nd\u0131k Ezmesi 700 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Amigo Kabuklu Yer F\u0131st\u0131\u011f\u0131 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Hardal 320 g::D:/Djangoserv/djangoapp/media/cv_training_images\\2025-12-08": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Harman Siyah \u00c7ay 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip \u0130nstant Klasik Kahve 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip \u0130nstant Gold Kahve 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berk Tiryakim Siyah \u00c7ay 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip 2'si 1 Arada Haz\u0131r Kahve 12 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vip Salep 17 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u015e\u00f6len Wapps \u00c7ikolatal\u0131 Kek 50 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u0130kram Kremal\u0131 F\u0131nd\u0131kl\u0131 Bisk\u00fcvi 3 x 84 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bruno Kremal\u0131 Sandvi\u00e7 Bisk\u00fcvi 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Muzlu Kek 60 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Haribo Starmix 80 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7ubuk Kraker 40 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Kakaolu Bisk\u00fcvi 3 x 125 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker P\u00f6tib\u00f6r Bisk\u00fcvi 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcsse Finger Bisk\u00fcvi 450 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Puf K\u0131rm\u0131z\u0131 Meyve Dolgulu Bisk\u00fcvi 20 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cicibebe Bisk\u00fcvi 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's F\u0131r\u0131ndan Cips Yo\u011furtlu Ve Ye\u015fillikli Parti Boy 134 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Nacho Corn Chips Super Size 130g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Simbat Sar\u0131 Leblebi 200 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patito 90 gr Baharat & Yo\u011furt Mevsim Ye\u015filleri Ka\u015f\u0131k Cips::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ekmecik Ev Yap\u0131m\u0131 F\u0131r\u0131nlam\u0131\u015f Mant\u0131 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Yerli K\u0131rm\u0131z\u0131 Mercimek 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biryag Aycicek Yagi 1 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Birya\u011f Ay\u00e7i\u00e7ek Ya\u011f\u0131 Pet 5 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Daphne 125 gr Vanilya Puding::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "F\u0131\u00e7\u0131 Elma Sirkesi 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebivita Devam S\u00fct\u00fc 2 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebivita 1 Devam S\u00fct\u00fc 500 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bol Bol Ranch Sos 310 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130nci Siyah Zeytin 381-460 Boy Cam 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr Ezogelin \u00c7orba 65 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Knorr Kremal\u0131 Domates \u00c7orbas\u0131 74 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Destan Tatl\u0131 K\u0131rm\u0131z\u0131 Toz Biber 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ozmo Mini Eggs \u00c7ikolata 154 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Seres Sriracha Sos 600 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u00fchne Ac\u0131 Hardal 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cafe Crown Latte Kahve 17 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Saban Ye\u015fil Mercimek 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Daphne Kakao Kilitli Ambalaj 100 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "I\u015f\u0131l G\u00fczellik G\u00fcl Kokulu Kat\u0131 Sabun 5 x 75 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Duru Okyanus Esintisi Banyo Sabunu 4'l\u00fc 600 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bulut \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 Mavi 3 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bulut \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 Pembe 3 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dalan Geleneksel Saf Zeytinya\u011fl\u0131 Sabun 4'l\u00fc 600 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Extra Konsantre \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 Amber 1440 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Extra \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131 Orkide 1008 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Extra \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 Lilyum 1440 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Active Fresh 1.5 kg::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Active Cold Power Beyazlar & Renkliler S\u0131v\u0131 Deterjan 1500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Detan Sinekk\u0131ran Su Bazl\u0131 - 275 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Renkliler \u0130\u00e7in S\u0131v\u0131 Deterjan 55 Y\u0131kama 3300 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Aks Bril Mutfak Temizleyici 1000 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Sprey Lilyum 450 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Sprey Orkide 450 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Axe Africa Erkek Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Blade Cool Fresh Erkek Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Blade Green Dream Erkek Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nivea Black & White Invisible Clear Kad\u0131n Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nivea Fresh Kad\u0131n Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Emotion Natural Bloom Kad\u0131n Deodorant 150 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Roomstar Pudra Etkisi Oda Spreyi Yedek 300 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nivea Men Fresh Active Roll-on Deodorant 25 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex B\u00fczg\u00fcl\u00fc \u00c7\u00f6p Torbas\u0131 Kokusuz 65 x 70 cm 15'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Protex B\u00fczg\u00fcl\u00fc \u00c7\u00f6p Torbas\u0131 Limon Kokulu 65 x 70 cm 15'li::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr.Bee Krem Limon Kokulu 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Blendax Yasemin \u00d6zl\u00fc Temizleyici Bak\u0131m \u015eampuan 470 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Colgate Max Ferahl\u0131k Bambu K\u00f6m\u00fcr Di\u015f Macunu 50 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Colgate Max Ferahl\u0131k Di\u015f Macunu 50 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Asperox Okyanus Mavisi Y\u00fczey Temizleyici Sedir & Sardunya Pa\u00e7uli 2.5 L::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Desto Ye\u015fil Limon Kokulu S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mr.Green Desenli Mikrofiber Temizlik Bezi 3'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Blendax Kepe\u011fe Kar\u015f\u0131 Etkili \u015eampuan 500 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor An\u0131nda Onar\u0131c\u0131 Bak\u0131m \u015eampuan 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor \u015eampuan G\u00fc\u00e7l\u00fc ve Parlak 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Clear Men Sa\u00e7 D\u00f6k\u00fclmesine Kar\u015f\u0131 \u015eampuan 350 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Head & Shoulders D\u00f6k\u00fclme Kar\u015f\u0131t\u0131 Kafein Etkili \u015eampuan 350 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Head & Shoulders Mentol Ferahl\u0131\u011f\u0131 \u015eampuan 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Capitol Normal Sa\u00e7lar \u0130\u00e7in \u015eampuan 700 ml::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "KiteKat Punch S\u0131\u011f\u0131r Etli Ya\u015f Kedi Mamas\u0131 85 g::D:/Djangoserv/djangoapp/media/cv_training_images\\5_11_2025": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek \u00c7ikolatal\u0131 Kek 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Pizza Kraker 76 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido S\u00fctl\u00fc \u00c7ikolatal\u0131 Gofret 35 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Ac\u0131l\u0131 M\u0131s\u0131r Cips 130 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tube Original Patates \u00c7erezi 160 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Barilla Spagetti Makarna N\u00b05 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131n\u0131k Sade Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okonat 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dido Trio Beyaz S\u00fctl\u00fc Bitter \u00c7ikolatal\u0131 Gofret 36.5 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Karam Gurme Bitter \u00c7ikolatal\u0131 Gofret 50 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Ho\u015fbe\u015f F\u0131nd\u0131k Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7izi Peynir & So\u011fan \u00c7\u0131t\u0131r At\u0131\u015ft\u0131rmal\u0131k 80 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nutymax Antep F\u0131st\u0131kl\u0131 Gofret 44 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Beyaz Sabunlu Y\u00fczey Temizlik Havlusu 96'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Asperox Mavi G\u00fc\u00e7 Kire\u00e7 \u00c7\u00f6z\u00fcc\u00fc Sprey 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku 0,5 Ya\u011fl\u0131 S\u00fct 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a M\u0131s\u0131r Konservesi 340 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Hamidiye 12 x 0,33::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "T\u00fcrk \u015eeker K\u00fcp \u015eeker 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Ho\u015fbe\u015f \u00c7ilek Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Rolls Ac\u0131 125 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dudomi Tavuk \u00c7e\u015fnili Noodle 5'li Po\u015fet 5 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tuka\u015f M\u0131s\u0131r Konservesi Ekonomik Paket 3 x 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7i\u00e7e\u011fim Lavabo A\u00e7\u0131c\u0131 3x70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mendiva Islak Havlu 101'li::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tamek %100 Kar\u0131\u015f\u0131k Meyve Aromal\u0131 Meyve Suyu 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Piko Portakall\u0131 & Pirin\u00e7 Patlakl\u0131 \u00c7ikolata 18 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie 5'li Tavuk Aromal\u0131 Haz\u0131r Noodle 5 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Mayonez 380 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestle Antep F\u0131st\u0131kl\u0131 S\u00fctl\u00fc Kare \u00c7ikolata 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Dakota Ay \u00c7ekirde\u011fi 250 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pastavilla Mant\u0131 Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kekstra J\u00f6lebol \u00c7ilekli Mini Kek 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Glint \u00c7ok Ama\u00e7l\u0131 Bitkisel Temizleyici 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Finish Quantum Max Bula\u015f\u0131k Makinesi Tableti 40'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Toz \u00c7ama\u015f\u0131r Deterjan\u0131 Renkli & Beyaz 4 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Domates Sal\u00e7as\u0131 830 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kemal K\u00fckrer Nar Ek\u015fisi 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berona Pesto Makarna Sosu 190 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Ket\u00e7ap 610 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Buzz B\u00f6\u011f\u00fcrtlen ve Lime Meyveli \u0130\u00e7ecek 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Akmina Karpuz & \u00c7ilek Maden Suyu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nuh'un Ankara Y\u00fcks\u00fck Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Patlayan Lezzet Ac\u0131 Baharatl\u0131 \u00c7ubuk Kraker 50 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Patlayan Lezzet Chili Lime \u00c7ubuk Kraker 50 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Halley 3 x 66 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie K\u00f6rili Haz\u0131r Noodle 5x75 gr::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Cheddar Sos 240 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Active Fresh Beyazlar \u0130\u00e7in Toz \u00c7ama\u015f\u0131r Deterjan\u0131 5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe 2'si 1 Arada S\u00fctl\u00fc K\u00f6p\u00fckl\u00fc 10 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku No Bir S\u00fctl\u00fc \u00c7ikolatal\u0131 Gofret 35 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kahve D\u00fcnyas\u0131 Gofrik F\u0131st\u0131kl\u0131 S\u00fctl\u00fc Gofret 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Barbek\u00fc Sos 350 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131z\u0131lay Karadut ve Frenk \u00dcz\u00fcm\u00fc Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pastavilla Burgu Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tat Cin M\u0131s\u0131r 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nestl\u00e9 Nesquik Tam Tah\u0131l Kakaolu M\u0131s\u0131r Gevre\u011fi 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "P\u0131nar %2.5 Ya\u011fl\u0131 S\u00fct 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe 3'\u00fc 1 Arada Original \u00c7\u00f6z\u00fcnebilir Kahve 10 x 17.5 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Browni Intense Mini \u00c7ikolatal\u0131 Kek 160 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Hero Baby S\u00fctl\u00fc 8 Tah\u0131ll\u0131 Meyveli P\u00fcre 200 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ozmo Hoppo \u00c7ilek Krema Dolgulu Bisk\u00fcvi 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Domestos \u00c7am Ferahl\u0131\u011f\u0131 3.24 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Ultra An\u0131nda Etki Kir & Ya\u011f S\u00f6k\u00fcc\u00fc 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fairy Limon S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fadan Form Kiraz Sapl\u0131 Kar\u0131\u015f\u0131k Bitki \u00c7ay\u0131 20 Adet::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fadan Ye\u015fil \u00c7ay Sade Yumu\u015fak \u0130\u00e7imli 20 Adet::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescaf\u00e9 3'\u00fc 1 Arada S\u00fctl\u00fc K\u00f6p\u00fckl\u00fc 17.4 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okokrem 400 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Marmarabirlik Kuru Sele Siyah Zeytin 4XS 750 400 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Deluxe F\u0131nd\u0131k Kremal\u0131 Gofret 220 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sarelle Gofret 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker 9 Kat Tat \u0130nce \u0130nce Hindistan Cevizli Kremal\u0131 Gofret 114 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kat Kat Antep F\u0131st\u0131kl\u0131 Milf\u00f6y 28 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Canpare \u00c7ikolatal\u0131 Bisk\u00fcvi 3'l\u00fc 243 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dudomi K\u00f6rili Noodle 5'li Po\u015fet 5 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ac\u0131 Biber Sal\u00e7as\u0131 650 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Kar\u0131\u015f\u0131k Sal\u00e7a 830 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu Domates Rendesi 685 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Billur Tuz Rafine \u0130yotlu Sofra Tuzu 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a K\u00f6z Biber 680 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tuka\u015f Garnit\u00fcr 560 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Garnit\u00fcr 560 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Az Ya\u011fl\u0131 Mayonez 840 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7i\u00e7e\u011fim Elma Bula\u015f\u0131k Deterjan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sleepy Natural Islak Bebek Havlusu 90'l\u0131::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Parti Peynir So\u011fan 160 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Nacho Peynirli M\u0131s\u0131r Cipsi Mega Boy 218 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Ac\u0131 Baharat Aromal\u0131 Parti Boy Cips 185 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Flamin' Hot Lime M\u0131s\u0131r Cipsi S\u00fcper Boy 102 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cappy Pulpy Portakal 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131z\u0131lay \u015eeftali & Mango Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yudum Egemden Riviera Zeytinya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Orkide Pet Ay\u00e7i\u00e7ek Ya\u011f\u0131 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Browni Gold Mini \u00c7ikolatal\u0131 Kek 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bal K\u00fcp\u00fc K\u00fcp \u015eeker 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku Banada 400 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "P\u0131nar Kido \u00c7ilekli S\u00fct 180 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Hardal 320 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Haribo Chamallows Pembe & Beyaz 130 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cicibebe Bisk\u00fcvi 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Birya\u011f Ay\u00e7i\u00e7ek Ya\u011f\u0131 Pet 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dr. Oetker Chocolate Pudding 147 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor An\u0131nda Onar\u0131c\u0131 Bak\u0131m \u015eampuan 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor \u015eampuan G\u00fc\u00e7l\u00fc ve Parlak 650 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Yellow Label Bardak Po\u015fet \u00c7ay 25'li 50 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7aykur Filiz \u00c7ay 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Karadem Filiz \u00c7ay 500 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Karadem Filiz \u00c7ay 1000 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Geleneksel Rize Siyah \u00c7ay 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Beyaz \u00c7ikolatal\u0131 Gofret 35 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Akmina Limon Aromal\u0131 Maden Suyu 6x200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe Classic Kahve Cam Kavanoz 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Haribo Happy Mix Yumu\u015fak \u015eeker 200 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Caramio Karamelli \u00c7ikolata 32 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kat Kat Tat \u00c7ilekli 28 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sarelle Hindistan Cevizli Gofret 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker F\u0131nd\u0131k R\u00fcyas\u0131 \u00c7ikolata 40.5 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku Miniki S\u00fctl\u00fc Kremal\u0131 Gofret 18 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Milka Choco Wafer Beyaz \u00c7ikolatal\u0131 Gofret 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Stix Karamel Par\u00e7a\u00e7\u0131kl\u0131 Bisk\u00fcvi 36 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Sebze Aromal\u0131 Haz\u0131r Noodle 75 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00d6nc\u00fc Tatl\u0131 Biber Sal\u00e7as\u0131 900 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Tatl\u0131 Biber Sal\u00e7as\u0131 650 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu K\u00f6zlenmi\u015f Patl\u0131can 540 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tat Salatal\u0131k Tur\u015fusu 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Miss S\u0131v\u0131 Elde Y\u0131kama Bula\u015f\u0131k Deterjan\u0131 Limon Kokulu 1000 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Miss Arap Sabunu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Perwoll A\u00e7\u0131k Renkliler S\u0131v\u0131 \u00c7ama\u015f\u0131r Deterjan\u0131 3 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuruyemi\u015f Tuzlu F\u0131st\u0131k 200 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya \u00c7i\u011f Kokteyl 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cipso Tr\u00fcf Mantar\u0131 Aromal\u0131 Cips 104 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezos Ultra Peynir & So\u011fan Aromal\u0131 M\u0131s\u0131r Cips 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Shots Taco M\u0131s\u0131r Cips 3 x 23 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lay's Klasik 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Rolls Jalapeno & Lime Flavour M\u0131s\u0131r Cipsi 109 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cappy Cool Pink \u015eekersiz \u00c7ilekli Limonata 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tamek Meyvelim Vi\u015fne \u0130\u00e7ece\u011fi 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Ice Tea \u00c7ilek A\u015fk\u0131 Pet 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Limonata 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Portakal Aromal\u0131 Meyve Suyu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Akmina Mango & Ananas Maden Suyu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131z\u0131lay Sade Afyonkarahisar Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Avoya Elma & Ada\u00e7ay\u0131 Meyveli Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yudum Ay\u00e7i\u00e7ek Ya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Halley \u00c7ikolata Kaplamal\u0131 Bisk\u00fcvi 30 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okoprens Bisk\u00fcvi 300 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Lifalif Yulaf Ezmesi 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "P\u0131nar \u00c7ocuk Devam S\u00fct\u00fc 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Muzlu Kek 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Active Fresh 1.5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yumo\u015f Sprey Orkide 450 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fadan Form Ananasl\u0131 Kar\u0131\u015f\u0131k Bitki \u00c7ay\u0131 20 adet::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fadan A\u00e7ai & Ananasl\u0131 Ye\u015fil \u00c7ay 20 Adet::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Yellow Label Demlik Po\u015fet \u00c7ay 48 x 3.2 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Karadem Demlik Po\u015fet \u00c7ay 48'li 163,2 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fu\u015f Gurme \u00c7ay\u0131 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Kahve D\u00fcnyas\u0131 Orta Kavrulmu\u015f T\u00fcrk Kahvesi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Lipton Yellow Label D\u00f6kme \u00c7ay 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7ikolatal\u0131 Gofret Bitter 36 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okokrem T\u00fcp 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor Sa\u00e7 D\u00f6k\u00fclmelerine Kar\u015f\u0131 Sa\u00e7 Bak\u0131m Kremi 350 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Duru S\u0131v\u0131 Sabun Avokado 1.5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker %60 Bitter Kare \u00c7ikolata 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Kombo \u00c7ikolataya Band\u0131r\u0131lm\u0131\u015f Bisk\u00fcvi 56 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Coco Star Hindistan Cevizli Bar 25 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ozmo Hoppo \u00c7ikolata Dolgulu Bisk\u00fcvi 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Albeni 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Albeni Beyaz \u00c7ikolata Kaplamal\u0131 Bar 36 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Hobby 25 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Halley Muzlu Pasta Tad\u0131nda Sandvi\u00e7 Bisk\u00fcvi 210 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Ho\u015fbe\u015f Kakao Kremal\u0131 Gofret 142 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Kat Kat Tat Kakaolu F\u0131nd\u0131kl\u0131 25 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dankek Magma Karamelli Kek 65 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Mini \u00c7ikolatal\u0131 Kek 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sarelle Antep F\u0131st\u0131kl\u0131 Gofret 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Milka Choco Cookies 168 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Milka Cake & Choc \u00c7ikolatal\u0131 Kek 175 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Popkek Mini Limonlu Kek 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Tutku Bold Kakao Kremal\u0131 Mozaik Bisk\u00fcvi 138 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti K\u0131rm\u0131z\u0131 Bal\u0131k Kraker 65 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Bardak Sebze Aromal\u0131 Noodle 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Berona Tavuklu Bardak Noodle 65 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dudomi Kore Usul\u00fc Noodle 5 x 70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Bezelye Konservesi 830 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Billur Tuz Rafine \u0130yotlu Sofra Tuzu 750 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu Enginar Konservesi 540 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tuka\u015f Bezelye 680 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Galle Nar Ek\u015fisi 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu Mayonez 550 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Mayonez 840 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu Ket\u00e7ap 650 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ac\u0131 Sos 330 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Ranch Sos 245 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tuka\u015f Ac\u0131l\u0131 Ket\u00e7ap 650 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ket\u00e7ap 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ranch Sos 310 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Sar\u0131msakl\u0131 Mayonez Sos 310 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Finish Makine Temizleyici S\u0131v\u0131 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Finish Bula\u015f\u0131k Makinesi Parlat\u0131c\u0131 800 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pril Ultra G\u00fc\u00e7 Limon S\u0131v\u0131 Bula\u015f\u0131k Deterjan\u0131 675 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Pril Bula\u015f\u0131k Deterjan\u0131 Limon 4 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Brid Bula\u015f\u0131k Makinesi Temizleyici 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7i\u00e7e\u011fim Limon Bula\u015f\u0131k Deterjan\u0131 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ace \u00c7ama\u015f\u0131r Suyu Klasik 4 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fakir Elde Y\u0131kama Hal\u0131 \u015eampuan\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tursil Matik Leylak Bah\u00e7esi Deterjan 30 Y\u0131kama 4.5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cicibebe Vitaminli Bebek Ekme\u011fi 125 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dalin Bebek \u015eampuan\u0131 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kar\u0131\u015f\u0131k 250 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya \u00c7\u0131t\u0131r Leblebi 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuruyemi\u015f Spesiyal Kokteyl 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Tuzlu Leblebi 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tad\u0131m Kavrulmu\u015f Siyah Ay \u00c7ekirde\u011fi 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tad\u0131m Kavrulmu\u015f Siyah Ay \u00c7ekirde\u011fi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tad\u0131m Kavrulmu\u015f Kabak \u00c7ekirde\u011fi 180 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Biftek So\u011fan M\u0131s\u0131r Cips 130 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Barbek\u00fc M\u0131s\u0131r Cipsi 130 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba T\u0131rt\u0131kl\u0131 Barbek\u00fc Patates Cipsi 200 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Popcorn 80 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Tr\u00fcf Mantar\u0131 Patates Cipsi 130 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Tatl\u0131 Ac\u0131 Biber & Krem Peyniri Patates Cipsi 135 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Mevsim Ye\u015fillikleri Patates Cipsi 135 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cheetos K\u0131v\u0131r K\u0131v\u0131r Peynir ve Baharat Aromal\u0131 M\u0131s\u0131r Cipsi 70 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Taco M\u0131s\u0131r Cipsi 130 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Taco Baharatl\u0131 M\u0131s\u0131r Cipsi 120 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ruffles Ket\u00e7ap Parti Boy Cips 160 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Doritos Extreme Mexicano Ac\u0131 Baharatl\u0131 M\u0131s\u0131r Cipsi 113 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Muhabbet Biftek & So\u011fan Aromal\u0131 M\u0131s\u0131r \u00c7erezi 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Muhabbet Tuzlu M\u0131s\u0131r \u00c7erezi 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Dev Yer F\u0131st\u0131kl\u0131 M\u0131s\u0131r \u00c7erezi Parti Boy 145 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Kokteyl M\u0131s\u0131r \u00c7erezi S\u00fcper Boy 117 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza Sinema Peynir So\u011fan M\u0131s\u0131r \u00c7erezi S\u00fcper Boy 117 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Coca-Cola 2.5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Mango Aromal\u0131 \u0130\u00e7ecek 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes %100 Kar\u0131\u015f\u0131k 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Do\u011fanay Ac\u0131l\u0131 \u015ealgam Suyu 2 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "K\u0131n\u0131k Mango Ananas Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Yudum Egemden Nat\u00fcrel S\u0131zma Zeytinya\u011f\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Komili Ay\u00e7i\u00e7ek Ya\u011f\u0131 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Orkide M\u0131s\u0131r \u00d6z\u00fc Ya\u011f\u0131 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Luppo Sandvi\u00e7 Kek 184 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin \u00c7ilekli Bisk\u00fcvi 325 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin Portakall\u0131 Bisk\u00fcvi 325 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Nero Bisk\u00fcvi 110 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7izi Tulum Peyniri & K\u00f6z Biber Aromal\u0131 \u00c7\u0131t\u0131r At\u0131\u015ft\u0131rmal\u0131k 80 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker S\u00fct M\u0131s\u0131r\u0131 Tad\u0131nda Badem Kraker 135 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bal K\u00fcp\u00fc Toz \u015eeker 3000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bal K\u00fcp\u00fc Toz \u015eeker 5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dr. Oetker \u015eekerli Vanilin 10 Adet 50 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bal K\u00fcp\u00fc Toz \u015eeker 1 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Torku Frema Kakaolu F\u0131nd\u0131k Kremas\u0131 400 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Danone Disney Kakaolu S\u00fct 180 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u00fcta\u015f Laktozsuz S\u00fct 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescaf\u00e9 3'\u00fc 1 Arada F\u0131nd\u0131k Aromal\u0131 17 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe 2si1 Arada \u00c7\u00f6z\u00fcnebilir Kahve 10 x 10 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nescafe Classic \u00c7\u00f6z\u00fcnebilir Kahve 200 g Ekonomik Paket::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker P\u00f6tib\u00f6r Bisk\u00fcvi Kakaolu 175 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Canpare F\u0131nd\u0131kl\u0131 Bisk\u00fcvi 3'l\u00fc 243 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Mentos Stick Naneli \u015eekerleme 38 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00d6nc\u00fc Domates Sal\u00e7as\u0131 830 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Schwarzkopf Taft Power Express An\u0131nda Kuruma Etkili Sa\u00e7 Spreyi No: 5 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Elidor Kepe\u011fe Kar\u015f\u0131 Etkili 2'si 1 Arada \u015eampuan & Bak\u0131m Kremi 400 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Por\u00e7\u00f6z Ekstra G\u00fc\u00e7l\u00fc Kire\u00e7 \u00c7\u00f6z\u00fcc\u00fc Sprey 750 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Akmina Karpuz \u00c7ilek Aromal\u0131 Maden Suyu 6x200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Napoliten 33 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Orkid Platinum Hijyenik Ped Normal 14'l\u00fc::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Orkid Platinum Hijyenik Ped Gece Ekonomik Paket 10'lu::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Stix Hindistan Cevizli 36 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Stix S\u00fctl\u00fc Bisk\u00fcvi 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Biscolata Stix Pirin\u00e7 Patlakl\u0131 Bisk\u00fcvi 34 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker 9 Kat Tat \u0130nce \u0130nce F\u0131nd\u0131kl\u0131 Gofret 114 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker \u00c7okomilk S\u00fctl\u00fc \u00c7ikolata 24 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Bidolu Kakao Kremal\u0131 Yer F\u0131st\u0131\u011f\u0131 Par\u00e7ac\u0131kl\u0131 Gofret 81 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Rulokat F\u0131nd\u0131kl\u0131 Gofret 170 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dankek Meyveli Baton Kek 200 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Dankek Mini \u00c7ilekli Tart Kek 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Bardak Dana Eti Aromal\u0131 Noodle 60 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie K\u00f6ri Aromal\u0131 Haz\u0131r Noodle 75 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Indomie Jumbo Paket K\u00f6rili Noodle 120 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Burcu Kuru Patl\u0131can Dolma 200 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Calv\u00e9 Barbek\u00fc Sos 290 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ac\u0131l\u0131 Ket\u00e7ap 1000 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ac\u0131l\u0131 Ket\u00e7ap 250 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Ket\u00e7ap 250 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7ok\u00e7a Mayonez 220 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Finish Tuz 1,5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Asperox Sparx Diamond Bula\u015f\u0131k Makinesi Kaps\u00fcl\u00fc 30'lu::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Renax Gold Bula\u015f\u0131k Makinesi Tableti 30'lu::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Ak\u0131ll\u0131 Kaps\u00fcl Pro Max Bula\u015f\u0131k Makinesi Tableti 32'li::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Marc \u00c7ama\u015f\u0131r Makinesi Temizleyicisi 500 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Brid Bula\u015f\u0131k Makinas\u0131 Tuzu 1,5 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7i\u00e7e\u011fim \u00c7ama\u015f\u0131r Makinesi Temizleyici 250 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fakir Makine Hal\u0131 \u015eampuan\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cif Ultra An\u0131nda Etki Sakura 1025 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Omo Express Fresh K\u00f6t\u00fc Koku Kar\u015f\u0131t\u0131 Beyazlar & Renkliler i\u00e7in S\u0131v\u0131 Deterjan 1480 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Perwoll Siyah \u00c7ama\u015f\u0131r Deterjan\u0131 1.5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vernel Max Taze Nergis \u00c7i\u00e7e\u011fi & Lavanta Yumu\u015fat\u0131c\u0131 1,44 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vernel Max Taze G\u00fcl Yumu\u015fat\u0131c\u0131 1.44 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Vernel Max Sensitive \u00c7ama\u015f\u0131r Yumu\u015fat\u0131c\u0131s\u0131 60 Y\u0131kama 1440 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Renkli ve Beyazlar i\u00e7in 5.5 kg Toz Deterjan::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo Mutlu Yuvam Renkliler ve Beyazlar 10 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Ariel Da\u011f Esintisi Toz \u00c7ama\u015f\u0131r Deterjan\u0131 26 Y\u0131kama 4 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Alo Toz \u00c7ama\u015f\u0131r Deterjan\u0131 Kar \u00c7i\u00e7e\u011fi 4 kg::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bingo S\u0131v\u0131 \u00c7ama\u015f\u0131r Deterjan\u0131 Onaran Koruma T\u00fcm Renkler 4 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Bebelac 1 Bebek S\u00fct\u00fc 0-6 Ay 800 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Hero Goodies Kay\u0131s\u0131 & Elma P\u00fcresi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sleepy Natural Bebek Bezi Midi 3 Beden 30'li::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Sleepy Natural Bebek Bezi Maxi 4 Beden 27'li::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuruyemi\u015f \u00c7i\u011f F\u0131nd\u0131k 150 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuru Meyve Kuru Kay\u0131s\u0131 250 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuruyemi\u015f Soslu Kaju 130 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezya Kuruyemi\u015f \u0130\u00e7 Ay \u00c7ekirde\u011fi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezos Ultra Taco Baharatl\u0131 M\u0131s\u0131r Cipsi 100 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba T\u0131rt\u0131kl\u0131 Pesto Patates Cipsi 200 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Samba Ket\u00e7apl\u0131 T\u0131rt\u0131kl\u0131 Patates Cips 135 G::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7erezza TV S\u00fct M\u0131s\u0131r \u00c7erezi S\u00fcper Boy 117 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Patos Baharatl\u0131 109 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Buzz Karadut & Ahududu Meyve Suyu 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Dimes Buzz Kivi-Lime Meyveli \u0130\u00e7ecek 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fuse Tea Egzotik Ejder & \u00c7ark\u0131felek Aromal\u0131 So\u011fuk \u00c7ay 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cappy Pulpy Portakal 330 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tamek \u015eeftali Nektar\u0131 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Damla Minera Limon Aromal\u0131 Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7aml\u0131ca Frambuaz Aromal\u0131 Cam \u015ei\u015fe Gazoz 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Avoya Frenk \u00dcz\u00fcm\u00fc & Papatya Meyveli Maden Suyu 6 x 200 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 0,
+            "split": 70.0
+        },
+        "Hayat Do\u011fal Mineralli Su 6 x 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 0,
+            "split": 70.0
+        },
+        "Hayat Do\u011fal Mineralli Su 6 x 1,5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 0,
+            "split": 70.0
+        },
+        "Komili Ay\u00e7i\u00e7ek Ya\u011f\u0131 2 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u0131rma Ay\u00e7i\u00e7ek Ya\u011f\u0131 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Orkide Kanola Ya\u011f\u0131 5 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 0,
+            "split": 70.0
+        },
+        "Eti Tartini Frambuazl\u0131 Turta Kek 114 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin Bisk\u00fcvi Portakall\u0131 Tek Lokmal\u0131k 114 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Probis At\u0131\u015ft\u0131rmal\u0131k 75 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Han\u0131meller Damla \u00c7ikolata 82 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Alt\u0131nba\u015fak \u00c7\u00f6rek Otlu Kinoal\u0131 Light Bisk\u00fcvi 5 x 40 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Baharatl\u0131 \u00c7ubuk Kraker 45 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Gong Peynir ve Ac\u0131 \u00c7e\u015fnili Pirin\u00e7 Patla\u011f\u0131 68 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nuh'un Ankara Yass\u0131 Spagetti Makarna 500 g::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130\u00e7im Rahat Yar\u0131m Ya\u011fl\u0131 Laktozsuz S\u00fct 1 L::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "P\u0131nar Kido Kakaolu S\u00fct 180 ml::D:/Djangoserv/djangoapp/media/cv_training_images/30_10_2025/34722_A101_PatikaYol": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "P\u0131nar Kido Kakaolu S\u00fct 180 ml::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\P\u0131nar_Kido_Kakaolu_S\u00fct_180_ml": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u0130\u00e7im Rahat Yar\u0131m Ya\u011fl\u0131 Laktozsuz S\u00fct 1 L::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u0130\u00e7im_Rahat_Yar\u0131m_Ya\u011fl\u0131_Laktozsuz_S\u00fct_1_L": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Nuh'un Ankara Yass\u0131 Spagetti Makarna 500 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Nuh_un_Ankara_Yass\u0131_Spagetti_Makarna_500_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Gong Peynir ve Ac\u0131 \u00c7e\u015fnili Pirin\u00e7 Patla\u011f\u0131 68 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Gong_Peynir_ve_Ac\u0131_\u00c7e\u015fnili_Pirin\u00e7_Patla\u011f\u0131_68_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Crax Baharatl\u0131 \u00c7ubuk Kraker 45 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Crax_Baharatl\u0131_\u00c7ubuk_Kraker_45_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Alt\u0131nba\u015fak \u00c7\u00f6rek Otlu Kinoal\u0131 Light Bisk\u00fcvi 5 x 40 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Alt\u0131nba\u015fak_\u00c7\u00f6rek_Otlu_Kinoal\u0131_Light_Bisk\u00fcvi_5_x_40_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Han\u0131meller Damla \u00c7ikolata 82 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Han\u0131meller_Damla_\u00c7ikolata_82_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00dclker Probis At\u0131\u015ft\u0131rmal\u0131k 75 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00dclker_Probis_At\u0131\u015ft\u0131rmal\u0131k_75_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Cin Bisk\u00fcvi Portakall\u0131 Tek Lokmal\u0131k 114 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Cin_Bisk\u00fcvi_Portakall\u0131_Tek_Lokmal\u0131k_114_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Eti Tartini Frambuazl\u0131 Turta Kek 114 g::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Eti_Tartini_Frambuazl\u0131_Turta_Kek_114_g": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "S\u0131rma Ay\u00e7i\u00e7ek Ya\u011f\u0131 5 L::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\S\u0131rma_Ay\u00e7i\u00e7ek_Ya\u011f\u0131_5_L": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Komili Ay\u00e7i\u00e7ek Ya\u011f\u0131 2 L::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Komili_Ay\u00e7i\u00e7ek_Ya\u011f\u0131_2_L": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "\u00c7aml\u0131ca Frambuaz Aromal\u0131 Cam \u015ei\u015fe Gazoz 6 x 200 ml::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\\u00c7aml\u0131ca_Frambuaz_Aromal\u0131_Cam_\u015ei\u015fe_Gazoz_6_x_200_ml": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Damla Minera Limon Aromal\u0131 Maden Suyu 6 x 200 ml::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Damla_Minera_Limon_Aromal\u0131_Maden_Suyu_6_x_200_ml": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Tamek \u015eeftali Nektar\u0131 1 L::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Tamek_\u015eeftali_Nektar\u0131_1_L": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Cappy Pulpy Portakal 330 ml::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Cappy_Pulpy_Portakal_330_ml": {
+            "usage": 100.0,
+            "split": 70.0
+        },
+        "Fuse Tea Egzotik Ejder & \u00c7ark\u0131felek Aromal\u0131 So\u011fuk \u00c7ay 1 L::D:\\Djangoserv\\djangoapp\\media\\cv_training_images\\scraped_datasets\\Fuse_Tea_Egzotik_Ejder___\u00c7ark\u0131felek_Aromal\u0131_So\u011fuk_\u00c7ay_1_L": {
+            "usage": 100.0,
+            "split": 70.0
+        }
+    },
+    "training_type": "New Model",
+    "transfer_model": "",
+    "model_type": "Object Classification",
+    "model_version": "v11",
+    "model_size": "Medium",
+    "single_class": false,
+    "tflite_export": false,
+    "custom_enabled": true,
+    "custom_settings": {
+        "epochs": "100",
+        "batch": "16",
+        "imgsz": "640",
+        "patience": "50",
+        "optimizer": "auto",
+        "lr0": "0.01",
+        "workers": "2",
+        "cache": "True"
+    },
+    "min_samples": "1"
+}
